@@ -1,8 +1,7 @@
-# Wiki TFG
-## Reunión (2022-11-04)
+# Reunión (2022-11-04)
 ***Inicio: 12:00 m  
 Finalización: 01:30 pm***.
-###Aspectos tratados en la reunión
+##Aspectos tratados en la reunión
 
 Funcionalidades de la aplicación  
 
