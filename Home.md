@@ -1,35 +1,24 @@
-<h1>Wiki TFG</h1>
-<section>
-    <h2>Reunión (2022-11-04)</h2>
-    <p>Inicio: 12:00 m</p>
-    <p>Finalización: 01:30 pm</p>
-    <h3>Aspectos tratados en la reunión</h3>
-    <p>Funcionalidades de la aplicación:</p>
-    <ul>
-        <ol>
-            <b>Gestion de Torneos</b>
-            <ul>
-                <ol></ol>
-            </ul>
-        </ol>
-        <ol>Sistema de Reporting</ol>
-        <ol>Gestión de Cuentas</ol>
-        <ol>Equilibrio de Partidas</ol>
-        <ol>Gestión de Premios</ol>
-        <ol>Gestión de Logros</ol>
-    </ul>
-    <p>Realizar GLOSARIO con términos de la aplicación</p>
-    <p>Estado del arte / Competencia: Buscar papers y aplicaciones similares</p>
-    <ol>
-        <ul>Gestion de torneos universitarios</ul>
-        <ul>API de RIOT</ul>
-    </ol>
-    <p>Mirar METRICA 3</p>
-    <p>UML: Empezar a mirar CASOS DE USO</p>
-<section>
-Footer
-© 2022 GitHub, Inc.
-Footer navigation
-[Terms](https://docs.github.com/en/github/site-policy/github-terms-of-service)
-[Privacy](https://docs.github.com/en/github/site-policy/github-privacy-statement)
-[Secu](https://github.com/security)
+# Wiki TFG
+## Reunión (2022-11-04)
+***Inicio: 12:00 m  
+Finalización: 01:30 pm***.
+###Aspectos tratados en la reunión
+
+Funcionalidades de la aplicación  
+
+- Gestión de Torneos  
+- Sistema de Reporting
+- Gestión de Cuentas
+- Equilibrio de Partidas
+- Gestión de Premios
+- Gestión de Logros
+
+Realizar GLOSARIO con términos de la aplicación  
+Estado del arte / Competencia: Buscar papers y aplicaciones similares
+
+- Gestión de torneos universitarios  
+- API de RIOT  
+
+
+- Mirar METRICA 3
+- UML: Empezar a mirar CASOS DE USO
